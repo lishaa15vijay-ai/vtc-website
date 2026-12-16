@@ -80,5 +80,6 @@ document.getElementById('prev').onclick = () => book.flipPrev();
 document.getElementById('next').onclick = () => book.flipNext();
 addEventListener('keydown', e => { if (e.key === 'ArrowRight') book.flipNext(); if (e.key === 'ArrowLeft') book.flipPrev(); });
 let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => build(book.getCurrentPageIndex()), 250); });
+if (innerWidth < 760) document.getElementById('hint').textContent = 'Swipe or tap a page corner to turn · pinch to zoom';
 build(0);
 </script></body></html>
