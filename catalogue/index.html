@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Product Catalogue | Vijay Trading Corporation</title>
+<meta name="description" content="Product catalogue of Vijay Trading Corporation, Bengaluru: electrical, thermal and industrial insulation materials since 1982.">
+<meta property="og:title" content="Vijay Trading Corporation — Product Catalogue">
+<meta property="og:description" content="Sleeves, tapes, papers, laminates, FRP, tubes, machined parts and high-temperature cables. Since 1982.">
+<meta property="og:image" content="https://www.vijaytradingcorporation.com/catalogue/cover-share.jpg">
+<meta property="og:url" content="https://www.vijaytradingcorporation.com/catalogue/">
+<meta name="theme-color" content="#063D2E">
+<link rel="icon" href="pages/logo.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#fff;overflow:hidden;
+  background:radial-gradient(120% 90% at 50% 10%,#12805D 0%,#0A5C45 40%,#063D2E 75%,#03281D 100%)}
+body:before{content:"";position:fixed;inset:0;background:repeating-linear-gradient(135deg,rgba(233,203,126,.04) 0 1px,transparent 1px 16px);pointer-events:none}
+header{position:fixed;top:0;left:0;right:0;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 13px/1.1 system-ui;letter-spacing:1.5px;text-transform:uppercase}
+.brand img{width:34px;height:34px}
+.brand small{display:block;font-weight:600;font-size:9px;letter-spacing:3px;color:#E9CB7E;margin-top:3px}
+.hact{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:20px;border:1px solid rgba(233,203,126,.55);background:rgba(0,0,0,.15);color:#fff;font:600 13px system-ui;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn:hover{background:rgba(233,203,126,.15)}
+.btn.wa{background:#1FAF54;border-color:#1FAF54}
+.btn svg{width:16px;height:16px;fill:currentColor}
+#stage{position:fixed;top:62px;bottom:70px;left:0;right:0;display:flex;align-items:center;justify-content:center;padding:0 56px}
+#book{box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.nav{position:fixed;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(233,203,126,.6);background:rgba(0,0,0,.2);color:#E9CB7E;font-size:22px;cursor:pointer;z-index:4;display:flex;align-items:center;justify-content:center}
+.nav:hover{background:rgba(233,203,126,.2)}
+#prev{left:10px}#next{right:10px}
+footer{position:fixed;bottom:0;left:0;right:0;height:64px;display:flex;align-items:center;justify-content:center;gap:12px;z-index:5;padding:0 12px}
+#count{font:600 13px system-ui;letter-spacing:1px;color:#E9CB7E;min-width:84px;text-align:center}
+select{height:36px;border-radius:20px;border:1px solid rgba(233,203,126,.55);background:#063D2E;color:#fff;font:600 13px system-ui;padding:0 12px;max-width:52vw}
+.hint{position:fixed;bottom:70px;left:0;right:0;text-align:center;font:500 11px system-ui;color:rgba(255,255,255,.55);pointer-events:none}
+@media (max-width:640px){.brand span{display:none}.btn .t{display:none}#stage{padding:0 8px}.nav{display:none}header{padding:0 10px}}
+</style></head><body>
+<header><a class="brand" href="https://www.vijaytradingcorporation.com/"><img src="pages/logo.png" alt=""><span>Vijay Trading Corporation<small>Product Catalogue</small></span></a>
+<div class="hact"><a class="btn" href="VTC-Catalogue.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 20h14" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg><span class="t">Download PDF</span></a>
+<a class="btn wa" href="https://api.whatsapp.com/send?phone=919611835067&text=Hello%20Vijay%20Trading%2C%20I%20saw%20your%20catalogue%20and%20would%20like%20a%20quote." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><span class="t">Ask for a quote</span></a></div></header>
+<div id="stage"><div id="book"></div></div>
+<button class="nav" id="prev" aria-label="Previous page">&#8249;</button><button class="nav" id="next" aria-label="Next page">&#8250;</button>
+<div class="hint" id="hint">Drag a corner, swipe, or use the arrow keys to turn pages</div>
+<footer><select id="toc" aria-label="Go to section"></select><span id="count"></span></footer>
+<script src="js/page-flip.browser.js"></script>
+<script>
+const N = 48, TOC = [["Cover", 1], ["About us", 2], ["Our product range", 3], ["01  Industrial Sleeves", 4], ["02  Adhesive Tapes", 8], ["03  Non-Adhesive Tapes", 12], ["04  Fibre Glass Products", 16], ["05  Insulation Paper & Film", 19], ["06  Industrial Sheets", 22], ["07  FRP Rods & Profiles", 26], ["08  Insulating Tubes", 33], ["09  Machined Parts & Blocks", 36], ["10  Industrial Cables", 41], ["Product index & applications", 45], ["How to order", 47]];
+const pages = Array.from({length: N}, (_, i) => `pages/p${String(i + 1).padStart(2, '0')}.jpg`);
+const stage = document.getElementById('stage');
+function dims() {
+  const portrait = innerWidth < 760;
+  const h = stage.clientHeight - 10, w = stage.clientWidth;
+  let ph = h, pw = ph / 1.4142;
+  const maxW = portrait ? w : w / 2;
+  if (pw > maxW) { pw = maxW; ph = pw * 1.4142; }
+  return {pw: Math.floor(pw), ph: Math.floor(ph), portrait};
+}
+let book;
+function build(start) {
+  const d = dims(), el = document.getElementById('book');
+  if (book) { book.destroy(); const n = document.createElement('div'); n.id = 'book'; stage.appendChild(n); }
+  book = new St.PageFlip(document.getElementById('book'), {width: d.pw, height: d.ph, size: 'fixed', showCover: true, usePortrait: d.portrait,
+    maxShadowOpacity: 0.45, mobileScrollSupport: false, flippingTime: 700, startPage: start || 0, autoSize: false});
+  book.loadFromImages(pages);
+  book.on('flip', upd); upd();
+}
+const sel = document.getElementById('toc');
+TOC.forEach(([t, p]) => { const o = document.createElement('option'); o.value = p; o.textContent = t; sel.appendChild(o); });
+sel.onchange = () => book.flip(+sel.value - 1);
+function upd() {
+  const i = book.getCurrentPageIndex() + 1, d = dims();
+  const two = !d.portrait && i > 1 && i < N;
+  document.getElementById('count').textContent = two ? `${i % 2 ? i - 1 : i}–${i % 2 ? i : i + 1} / ${N}` : `${i} / ${N}`;
+  let cur = TOC[0][1]; TOC.forEach(([t, p]) => { if (p <= i + (two ? 1 : 0)) cur = p; }); sel.value = cur;
+  if (i > 1) document.getElementById('hint').style.display = 'none';
+}
+document.getElementById('prev').onclick = () => book.flipPrev();
+document.getElementById('next').onclick = () => book.flipNext();
+addEventListener('keydown', e => { if (e.key === 'ArrowRight') book.flipNext(); if (e.key === 'ArrowLeft') book.flipPrev(); });
+let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => build(book.getCurrentPageIndex()), 250); });
+build(0);
+</script></body></html>
